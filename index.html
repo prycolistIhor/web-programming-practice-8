@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Time Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <aside class="sidebar">
+      <div class="profile-card">
+        <img src="assets/images/avatar_male.png" alt="User avatar" class="avatar" />
+        <div class="profile-info">
+          <p class="report-for">Report for</p>
+          <h1 class="name">Ihor Danylov</h1>
+        </div>
+      </div>
+
+      <nav class="view-toggle">
+        <button class="toggle-btn active" data-view="daily">Daily</button>
+        <button class="toggle-btn" data-view="weekly">Weekly</button>
+      </nav>
+    </aside>
+
+    <section class="activities-grid" id="activities"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

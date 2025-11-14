@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f1424;
+  color: white;
+  font-family: 'Rubik', sans-serif;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  display: grid;
+  gap: 2rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .container {
+    grid-template-columns: 254px 1fr;
+    align-items: start;
+    max-width: 1100px;
+  }
+
+  .sidebar {
+    grid-row: 1 / -1;
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    align-items: flex-start;
+  }
+
+  .container {
+    margin-top: 2rem;
+  }
+}
+
+.profile-card {
+  background: #1c1f4a;
+  border-radius: 1rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.report-for {
+  font-size: 0.9rem;
+  color: #6e729f;
+}
+
+.name {
+  font-size: 2rem;
+  font-weight: 300;
+}
+
+.view-toggle {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #6e729f;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  text-align: left;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.toggle-btn::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s;
+}
+
+.toggle-btn.active,
+.toggle-btn:hover {
+  color: white;
+}
+
+.toggle-btn.active::after {
+  width: 100%;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.activity-card {
+  background: #1c1f4a;
+  border-radius: 1rem;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.activity-header {
+  height: 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.activity-header::after {
+  content: '';
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+}
+
+.activity-content {
+  padding: 1.5rem;
+}
+
+.activity-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.time-current {
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin: 0.5rem 0;
+}
+
+.time-previous {
+  color: #6e729f;
+  font-size: 0.9rem;
+}
